@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=, initial-scale=1.0" />
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 2px;
+    }
+
+    .container {
+      height: 100vh;
+      background-color: #ffffff;
+      margin: 1px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 150px 2fr 2fr 2fr 2fr 2fr 3fr 120px ;
+      grid-template-areas:
+        "box1 box1"
+        "box2 box2"
+        "box3 box4"
+        "box5 box6"
+        "box7 box7"
+        "box8 box8"
+        "box9 box9"
+        "box10 box10";
+    }
+
+    .box1 {
+      background-color: yellow;
+      border: 2px solid rgb(244, 244, 130);
+      margin:  10px;
+      grid-area: box1;
+    }
+
+    .box2 {
+      background-color: orange;
+      border: 2px solid rgb(253, 208, 125);
+      margin: 10px;
+      grid-area: box2;
+    }
+
+    .box3 {
+      background-color: palevioletred;
+      border: 2px solid rgb(255, 222, 227);
+      margin: 10px;
+      grid-area: box3;
+    }
+
+    .box4 {
+      background-color: darkcyan;
+      border: 2px solid rgb(130, 255, 255);
+      margin: 10px;
+      grid-area: box4;
+    }
+
+    .box5 {
+      background-color: lightgreen;
+      border: 2px solid rgb(130, 255, 130);
+      margin: 10px;
+      grid-area: box5;
+    }
+
+    .box6 {
+      background-color: darkblue;
+      border: 2px solid rgb(130, 130, 255);
+      margin: 10px;
+      grid-area: box6;
+    }
+
+    .box7 {
+      background-color: red;
+      border: 2px solid rgb(255, 130, 130);
+      margin: 10px;
+      grid-area: box7;
+    }
+
+    .box8 {
+      background-color: aqua;
+      border: 2px solid rgb(130, 253, 253);
+      margin: 10px;
+      grid-area: box8;
+    }
+
+    .box9 {
+      background-color: brown;
+      border: 2px solid rgb(255, 130, 130);
+      margin: 10px;
+      grid-area: box9;
+    }
+
+    .box10 {
+      background-color: purple;
+      border: 2px solid rgb(254, 130, 254);
+      margin: 10px;
+      grid-area: box10;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <div class="box4"></div>
+    <div class="box5"></div>
+    <div class="box6"></div>
+    <div class="box7"></div>
+    <div class="box8"></div>
+    <div class="box9"></div>
+    <div class="box10"></div>
+  </div>
+</body>
+
+</html>
